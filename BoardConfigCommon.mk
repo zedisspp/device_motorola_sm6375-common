@@ -183,3 +183,7 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 # inherit from the proprietary version
 include vendor/motorola/sm6375-common/BoardConfigVendor.mk
+
+# Display: sm8350 lacks libdisplayconfig.qti, use the opensource one
+PRODUCT_SOONG_NAMESPACES += vendor/qcom/opensource/display
+override SOONG_CONFIG_qtidisplay_libdisplayconfig_qti_namespace := vendor/qcom/opensource/display
