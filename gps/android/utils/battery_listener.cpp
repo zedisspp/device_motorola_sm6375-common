@@ -26,6 +26,7 @@
 * OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
 * IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 */
+#include <mutex>
 #include "battery_listener.h"
 #ifdef LOG_TAG
 #undef LOG_TAG
