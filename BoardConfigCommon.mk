@@ -187,3 +187,6 @@ include vendor/motorola/sm6375-common/BoardConfigVendor.mk
 # Display: sm8350 lacks libdisplayconfig.qti, use the opensource one
 PRODUCT_SOONG_NAMESPACES += vendor/qcom/opensource/display
 override SOONG_CONFIG_qtidisplay_libdisplayconfig_qti_namespace := vendor/qcom/opensource/display
+
+# RMNET: stock adpl needs the old rmnet_data API
+$(call soong_config_set,rmnetctl,old_rmnet_data,true)
